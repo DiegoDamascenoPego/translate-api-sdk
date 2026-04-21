@@ -1,4 +1,4 @@
-# SA TACC – Translations SDK
+# Translations SDK
 
 SDK de tradução automática para aplicações Spring Boot, integrado à **Google Cloud Translation API v3**.  
 Detecta campos anotados em entidades JPA, persiste as traduções em banco de dados e as expõe dinamicamente via serialização Jackson, respeitando o `Locale` da requisição.
@@ -221,7 +221,7 @@ Accept-Language: pt
 
 ## Fluxo Interno
 
-> 📄 Documentação completa do fluxo de comunicação: [TDN – SA Comercialização Translation SDK](https://tdn.totvs.com/pages/viewpage.action?pageId=1054134206)
+> 📄 Documentação completa do fluxo de comunicação: ![Translation SDK](./docs/diagram.png)
 
 ```
 POST/PUT Entidade JPA
@@ -293,10 +293,5 @@ O artefato gerado é:
 ```
 target/sa-taco-translations-sdk-1.0.0-SNAPSHOT.jar
 ```
-
----
-
-## Exemplo de Uso
-![Exemplo de uso do SDK](docs/usage_exemplo.png)
 
 
