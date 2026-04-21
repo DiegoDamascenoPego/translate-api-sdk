@@ -291,7 +291,7 @@ mvn clean install
 O artefato gerado é:
 
 ```
-target/sa-taco-translations-sdk-1.0.0-SNAPSHOT.jar
+transalate-api-sdk-1.0.0-SNAPSHOT.jar
 ```
 
 
