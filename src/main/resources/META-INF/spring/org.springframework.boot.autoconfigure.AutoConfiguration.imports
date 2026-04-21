@@ -1,0 +1,2 @@
+config.example.api.CacheAutoConfiguration
+config.example.api.TranslateAutoConfiguration

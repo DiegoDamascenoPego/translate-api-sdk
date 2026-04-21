@@ -1,0 +1,12 @@
+translate:
+  # Habilitado por padrão, alinhado à documentação do SDK; a aplicação consumidora pode sobrescrever.
+  enable: true
+  google:
+    # Exemplos de configuração; substitua pelos valores reais no projeto consumidor.
+    # credentials: classpath:google/credentials.json
+    # project: my-gcp-project-id
+    # location: us-central1
+    # dataset-id: my-adaptive-mt-dataset
+    # glossary-id: my-glossary
+    # glossary-gcs-uri: gs://my-bucket/translate/glossary.csv
+    # adaptive-mt-gcs-uri: gs://my-bucket/translate/corpus.tsv
